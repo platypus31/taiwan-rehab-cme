@@ -1,82 +1,13 @@
 {
- "updated_at": "2026-11-27T11:52:05+08:00",
- "count": 28,
+ "updated_at": "2026-11-30T11:01:19+08:00",
+ "count": 23,
  "sources": {
-  "台灣復健醫學會": 24,
-  "台灣兒童復健醫學會": 3,
-  "連倚南教授復健醫學教育基金會": 1
+  "台灣復健醫學會": 21,
+  "台灣兒童復健醫學會": 2,
+  "連倚南教授復健醫學教育基金會": 0
  },
- "errors": [
-  "「連倚南教授復健醫學教育基金會」這次沒有抓到資料，顯示的是 2026-11-27T11:52:05+08:00 的舊資料（1 筆）",
-  "連倚南教授復健醫學教育基金會：連倚南教授復健醫學教育基金會：行事曆頁找不到內文區塊（頁面可能改版）"
- ],
+ "errors": [],
  "events": [
-  {
-   "date": "2026-11-29",
-   "title": "『支持「由口進食」的進食支持實務與體系建構-借鏡日本臨床現場的跨專業合作、營養與飲食照護』課程115.11.29(共5時)(2.5點)",
-   "organizer": "台灣咀嚼吞嚥障礙醫學學會",
-   "location": "台北市中正區常德街1號(台大醫院西址復健大樓4樓415教室)",
-   "credits": 2.5,
-   "region": "北部",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4574.html",
-   "categories": [
-    "吞嚥與語言"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "以兒童為中心的早期療育―從醫療評估、教育支持到成效評量 (協辦；積分：1.5)",
-   "organizer": "中國醫藥大學兒童醫院兒童發展聯合評估中心",
-   "location": "中國醫藥大學附設醫院-癌症中心大樓 1 樓-階梯教室 (台中市北區學士路 6 號)",
-   "credits": 1.5,
-   "region": "中部",
-   "source": "台灣兒童復健醫學會",
-   "url": "https://www.tapedpmr.org.tw/activity/info.asp?/272.html",
-   "categories": [
-    "兒童復健"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "以家庭為中心的跨專業評估與介入：從發展性協調障礙（DCD）看見兒童神經發展與潛在疾病115.11.29(共5時)(2.5點)",
-   "organizer": "馬偕紀念醫院",
-   "location": "台北市中山區中山北路二段92號福音樓九樓大禮堂",
-   "credits": 2.5,
-   "region": "北部",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4571.html",
-   "categories": [
-    "兒童復健"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "神經肌肉骨骼超音波工作坊—2026進階班115.11.29(共7時)(7點)",
-   "organizer": "財團法人台北市連倚南教授復健醫學教育基金會、台灣肌肉骨骼神經超音波醫學會",
-   "location": "臺大醫院復健大樓一樓 (台北市常德街1號)",
-   "credits": 7.0,
-   "region": "北部",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4572.html",
-   "categories": [
-    "骨骼肌肉",
-    "超音波與介入"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "title": "骨骼肌肉系統超音波檢查工作坊-進階班",
-   "organizer": "財團法人台北市連倚南教授復健醫學教育基金會",
-   "location": "",
-   "credits": null,
-   "region": "北部",
-   "source": "連倚南教授復健醫學教育基金會",
-   "url": "https://lien.foundation/yearlyplan/",
-   "categories": [
-    "超音波與介入"
-   ]
-  },
   {
    "date": "2026-12-05",
    "title": "2026 台灣醫療科技展學術研討會：粒線體醫學 × 腦疾病Hybrid Meeting（實體＋線上）(共2時50分)(1.5點)",
@@ -372,7 +303,6 @@
  "feeds": {
   "": "all.ics",
   "北部": "region-north.ics",
-  "中部": "region-central.ics",
   "南部": "region-south.ics",
   "東部": "region-east.ics",
   "線上": "region-online.ics",
