@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-03T01:06:31+08:00",
- "count": 25,
+ "updated_at": "2026-12-04T05:15:00+08:00",
+ "count": 27,
  "sources": {
-  "台灣復健醫學會": 23,
-  "台灣兒童復健醫學會": 2,
+  "台灣復健醫學會": 24,
+  "台灣兒童復健醫學會": 3,
   "連倚南教授復健醫學教育基金會": 0
  },
  "errors": [],
@@ -311,6 +311,30 @@
    "categories": [
     "疼痛"
    ]
+  },
+  {
+   "date": "2027-01-10",
+   "title": "【直播課程】選擇性緘默症的探究與解碼 (合辦；積分：2)",
+   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+   "location": "直播場：使用 Google meet 進行直播，課程資訊與直播連結將於課前 2 日寄發",
+   "credits": 2.0,
+   "region": "線上",
+   "source": "台灣兒童復健醫學會",
+   "url": "https://www.tapedpmr.org.tw/activity/info.asp?/279.html",
+   "categories": [
+    "兒童復健"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "title": "【直播課程】選擇性緘默症的探究與解碼116.01.10(共2時)(1點)",
+   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+   "location": "線上課程",
+   "credits": 1.0,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4586.html",
+   "categories": []
   },
   {
    "date": "2027-01-16",
