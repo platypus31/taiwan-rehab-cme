@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-04T05:15:00+08:00",
- "count": 27,
+ "updated_at": "2026-12-04T18:51:46+08:00",
+ "count": 32,
  "sources": {
-  "台灣復健醫學會": 24,
+  "台灣復健醫學會": 29,
   "台灣兒童復健醫學會": 3,
   "連倚南教授復健醫學教育基金會": 0
  },
@@ -103,6 +103,19 @@
    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4582.html",
    "categories": [
     "骨骼肌肉",
+    "超音波與介入"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "title": "第十一屆神經骨骼肌肉系統超音波工作坊115.12.12(共6時30分)、115.12.13(共7時)(2.6/3.5點)",
+   "organizer": "中華民國醫用超音波學會",
+   "location": "台北國際會議中心",
+   "credits": 3.5,
+   "region": "北部",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4591.html",
+   "categories": [
     "超音波與介入"
    ]
   },
@@ -348,6 +361,54 @@
    "categories": [
     "運動醫學"
    ]
+  },
+  {
+   "date": "2027-03-31",
+   "title": "【線上課程】吞嚥生理介紹及臨床治療系列課程116.01.01-116.03.31(共3時13分)(2.35點)",
+   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+   "location": "線上課程",
+   "credits": 2.35,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4587.html",
+   "categories": [
+    "吞嚥與語言"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "title": "【線上課程】脊椎手術及術後照護系列課程116.01.01-116.03.31(共3時20分)(1.67點)",
+   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+   "location": "線上課程",
+   "credits": 1.67,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4588.html",
+   "categories": [
+    "骨骼肌肉"
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "title": "【線上課程】高齡健康、影像診斷與運動照護系列課程116.01.01-116.03.31(共3時9分)(1.91點)",
+   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+   "location": "線上課程",
+   "credits": 1.91,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4590.html",
+   "categories": []
+  },
+  {
+   "date": "2027-12-31",
+   "title": "【線上課程】下肢生物力學與足踝矯正技術系列課程116.01.01-116.12.31(共2時30分)(1.25點)",
+   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
+   "location": "線上課程",
+   "credits": 1.25,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4589.html",
+   "categories": []
   }
  ],
  "feeds": {
