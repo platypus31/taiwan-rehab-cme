@@ -1,27 +1,13 @@
 {
- "updated_at": "2026-12-06T10:51:13+08:00",
- "count": 26,
+ "updated_at": "2026-12-07T10:56:06+08:00",
+ "count": 25,
  "sources": {
-  "台灣復健醫學會": 23,
+  "台灣復健醫學會": 22,
   "台灣兒童復健醫學會": 3,
   "連倚南教授復健醫學教育基金會": 0
  },
  "errors": [],
  "events": [
-  {
-   "date": "2026-12-06",
-   "title": "2026年台灣復健專科超音波導引脊椎注射認證(8時30分)(4點)",
-   "organizer": "台灣復健醫學會",
-   "location": "林口長庚醫院手術技能訓練中心（研究大樓8樓）",
-   "credits": 4.0,
-   "region": "其他",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4533.html",
-   "categories": [
-    "骨骼肌肉",
-    "超音波與介入"
-   ]
-  },
   {
    "date": "2026-12-12",
    "title": "2026年 Prolotherapy of Shoulder 肩關節增生療法115.12.12(共1時)(0.5點)",
