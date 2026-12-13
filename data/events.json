@@ -1,40 +1,13 @@
 {
- "updated_at": "2026-12-12T19:34:53+08:00",
- "count": 28,
+ "updated_at": "2026-12-13T17:20:53+08:00",
+ "count": 26,
  "sources": {
-  "台灣復健醫學會": 25,
+  "台灣復健醫學會": 23,
   "台灣兒童復健醫學會": 3,
   "連倚南教授復健醫學教育基金會": 0
  },
  "errors": [],
  "events": [
-  {
-   "date": "2026-12-12",
-   "title": "2026年 Prolotherapy of Shoulder 肩關節增生療法115.12.12(共1時)(0.5點)",
-   "organizer": "台灣增生療法醫學會",
-   "location": "線上課程",
-   "credits": 0.5,
-   "region": "線上",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4582.html",
-   "categories": [
-    "骨骼肌肉",
-    "超音波與介入"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "title": "第十一屆神經骨骼肌肉系統超音波工作坊115.12.12(共6時30分)、115.12.13(共7時)(2.6/3.5點)",
-   "organizer": "中華民國醫用超音波學會",
-   "location": "台北國際會議中心",
-   "credits": 3.5,
-   "region": "北部",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4591.html",
-   "categories": [
-    "超音波與介入"
-   ]
-  },
   {
    "date": "2026-12-13",
    "title": "肌筋膜疼痛評估與治療: 臨床實務工作坊(下)115.12.13(共6時40分)(3.5點)",
