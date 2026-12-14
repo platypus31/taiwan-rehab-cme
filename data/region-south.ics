@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:taiwan-rehab-cme-9d01673fa31092037f0859b9beeaccabb71a21e1
-DTSTAMP:20261124T054017Z
+DTSTAMP:20261214T094446Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:脊椎手術發展趨勢116.01.08(共2時)(1點)
@@ -30,8 +30,22 @@ DESCRIPTION:主辦：屏基醫療財團法人屏東基督教醫院\n積分
  （時間為整天，實際起訖請看主辦單位公告）
 END:VEVENT
 BEGIN:VEVENT
+UID:taiwan-rehab-cme-40b848e9fe9f3cc19c3484579269219e981781f3
+DTSTAMP:20261214T094446Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:TBMJ 骨骼優化論壇-骨肌關新視野(南區) 116.01.16(共1
+ 時30分)(0.75點)
+LOCATION:高雄洲際酒店 3樓大宴會廳
+URL:https://www.pmr.org.tw/active_news/active_info.asp?/4595.html
+DESCRIPTION:主辦：台灣骨鬆肌少關節防治學會\n積分：0.75 
+ 點\n分類：骨骼肌肉\n來源：台灣復健醫學會\n簡章與報
+ 名：https://www.pmr.org.tw/active_news/active_info.asp?/4595.html\n（
+ 時間為整天，實際起訖請看主辦單位公告）
+END:VEVENT
+BEGIN:VEVENT
 UID:taiwan-rehab-cme-aa6a78f2b91ae40c242cc6392b09093c7aac6271
-DTSTAMP:20261124T054017Z
+DTSTAMP:20261214T094446Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:癌症族群運動處方學術研討會暨工作坊第三季 116.01

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T17:20:53+08:00",
+ "updated_at": "2026-12-14T17:44:46+08:00",
  "count": 26,
  "sources": {
   "台灣復健醫學會": 23,
@@ -8,19 +8,6 @@
  },
  "errors": [],
  "events": [
-  {
-   "date": "2026-12-13",
-   "title": "肌筋膜疼痛評估與治療: 臨床實務工作坊(下)115.12.13(共6時40分)(3.5點)",
-   "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
-   "location": "杏誠復健診所 (台北市大安區信義路四段173號2樓)",
-   "credits": 3.5,
-   "region": "北部",
-   "source": "台灣復健醫學會",
-   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4567.html",
-   "categories": [
-    "疼痛"
-   ]
-  },
   {
    "date": "2026-12-19",
    "title": "115年運動禁藥諮詢醫師培訓課程(二) 115.12.19(共6時10分)(3.8點)",
@@ -248,6 +235,19 @@
    "source": "台灣復健醫學會",
    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4586.html",
    "categories": []
+  },
+  {
+   "date": "2027-01-16",
+   "title": "TBMJ 骨骼優化論壇-骨肌關新視野(南區) 116.01.16(共1時30分)(0.75點)",
+   "organizer": "台灣骨鬆肌少關節防治學會",
+   "location": "高雄洲際酒店 3樓大宴會廳",
+   "credits": 0.75,
+   "region": "南部",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4595.html",
+   "categories": [
+    "骨骼肌肉"
+   ]
   },
   {
    "date": "2027-01-16",
