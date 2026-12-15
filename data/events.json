@@ -6,7 +6,10 @@
   "台灣兒童復健醫學會": 3,
   "連倚南教授復健醫學教育基金會": 0
  },
- "errors": [],
+ "errors": [
+  "「台灣復健醫學會」這次沒有抓到資料，顯示的是 2026-12-14T17:44:46+08:00 的舊資料（23 筆）",
+  "台灣復健醫學會：GET https://www.pmr.org.tw/active_news/active.asp 失敗: HTTPSConnectionPool(host='www.pmr.org.tw', port=443): Read timed out. (read timeout=30)"
+ ],
  "events": [
   {
    "date": "2026-12-19",
