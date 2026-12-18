@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T09:57:46+08:00",
- "count": 26,
+ "updated_at": "2026-12-18T09:05:14+08:00",
+ "count": 29,
  "sources": {
-  "台灣復健醫學會": 23,
+  "台灣復健醫學會": 26,
   "台灣兒童復健醫學會": 3,
   "連倚南教授復健醫學教育基金會": 0
  },
@@ -263,6 +263,36 @@
    ]
   },
   {
+   "date": "2027-01-17",
+   "title": "20270117 安倍影超音波線上課程-類風濕性關節炎與間質性肺病的超音波臨床應用-裘喻翔醫師(共1時)(0.5點)",
+   "organizer": "台灣疼痛醫學會",
+   "location": "線上課程",
+   "credits": 0.5,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4598.html",
+   "categories": [
+    "骨骼肌肉",
+    "心肺復健",
+    "超音波與介入",
+    "疼痛"
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "title": "台中慈濟醫院20周年慶醫學研討會-復健醫學部 肌肉骨骼超音波課程116.01.23(共2時45分)(2.75點)",
+   "organizer": "佛教慈濟醫療財團法人台中慈濟醫院",
+   "location": "台中慈濟醫院大愛樓5樓501會議室",
+   "credits": 2.75,
+   "region": "中部",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4596.html",
+   "categories": [
+    "骨骼肌肉",
+    "超音波與介入"
+   ]
+  },
+  {
    "date": "2027-02-21",
    "title": "住院醫師專業精進課程- 下肢關節復健116.02.21(共3時)(3點)",
    "organizer": "財團法人台北市連倚南教授復健醫學教育基金會",
@@ -324,6 +354,17 @@
    "categories": []
   },
   {
+   "date": "2027-10-17",
+   "title": "TMS線上實務研討會116.01.17 (共2時)、116.03.21 (共2時)、116.05.16(共2時)、116.07.18(共2時)、116.10.17(共2時)(1/1/1/1/1點)",
+   "organizer": "台灣臨床TMS腦刺激學會",
+   "location": "線上課程",
+   "credits": 1.0,
+   "region": "線上",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4597.html",
+   "categories": []
+  },
+  {
    "date": "2027-12-31",
    "title": "【線上課程】下肢生物力學與足踝矯正技術系列課程116.01.01-116.12.31(共2時30分)(1.25點)",
    "organizer": "宏恩醫療財團法人宏恩綜合醫院復健科",
@@ -338,6 +379,7 @@
  "feeds": {
   "": "all.ics",
   "北部": "region-north.ics",
+  "中部": "region-central.ics",
   "南部": "region-south.ics",
   "東部": "region-east.ics",
   "線上": "region-online.ics",
