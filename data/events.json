@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-30T10:19:11+08:00",
- "count": 23,
+ "updated_at": "2026-12-31T10:00:28+08:00",
+ "count": 25,
  "sources": {
-  "台灣復健醫學會": 21,
+  "台灣復健醫學會": 23,
   "台灣兒童復健醫學會": 2,
   "連倚南教授復健醫學教育基金會": 0
  },
@@ -164,6 +164,19 @@
   },
   {
    "date": "2027-01-17",
+   "title": "116.01.17防護升級2026運動傷害防護整合研討會(共6時)(3.5點)",
+   "organizer": "衛生福利部臺北醫院、中華民國運動徒手保健協會",
+   "location": "衛生福利部台北醫院8樓國際會議廳",
+   "credits": 3.5,
+   "region": "北部",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4602.html",
+   "categories": [
+    "運動醫學"
+   ]
+  },
+  {
+   "date": "2027-01-17",
    "title": "20270117 安倍影超音波線上課程-類風濕性關節炎與間質性肺病的超音波臨床應用-裘喻翔醫師(共1時)(0.5點)",
    "organizer": "台灣疼痛醫學會",
    "location": "線上課程",
@@ -216,6 +229,20 @@
    "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4593.html",
    "categories": [
     "骨骼肌肉"
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "title": "以家庭為中心的語言療育：日常生活plus親子共讀加乘發展UP UP UP 116.03.21(共3時40分)(2點)",
+   "organizer": "臺北榮民總醫院 復健醫學部 - 早療評估中心",
+   "location": "臺北榮民總醫院 醫療創新中心 (第三門診九樓)",
+   "credits": 2.0,
+   "region": "北部",
+   "source": "台灣復健醫學會",
+   "url": "https://www.pmr.org.tw/active_news/active_info.asp?/4601.html",
+   "categories": [
+    "兒童復健",
+    "吞嚥與語言"
    ]
   },
   {
